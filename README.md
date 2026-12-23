@@ -1,2 +1,2 @@
-# Ho-Minh-Tu-_-Python
+# Ho-Minh-Tu_Python
 Bài tập Python
